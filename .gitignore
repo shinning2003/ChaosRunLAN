@@ -1,0 +1,68 @@
+# Unity generated folders
+[L Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Cc]aptures/
+
+# Auto-generated crash reports
+sysinfo.txt
+
+# Unity3D generated meta files
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Unity3D generated lock files
+*.lock
+
+# Unity crash reports
+*.dmp
+
+# Visual Studio / Rider / VSCode
+.vs/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Build outputs
+*.apk
+*.aab
+*.exe
+*.app
+
+# Package manager
+packages/
+*.unitypackage
+
+# Unity Hub
+UnityPackageManager/
+
+# Node modules
+node_modules/
+Game/server/node_modules/
